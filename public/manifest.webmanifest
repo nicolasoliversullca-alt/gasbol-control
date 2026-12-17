@@ -1,0 +1,9 @@
+{
+  "name": "GasBol · Control",
+  "short_name": "GasBol",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#C8102E",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
