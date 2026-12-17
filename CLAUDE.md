@@ -30,9 +30,11 @@ pruebas, está en `LEEME.md`.
 Hecho:
 1. Supabase: proyecto nuevo, Cron activo, `INSTALAR_GASBOL.sql` ejecutado (57 tablas, administrador creado).
 2. Código subido a este repositorio.
+3. Netlify: proyecto `gasbol-control` (gasbol-control.netlify.app) importado desde este repositorio, con las
+   2 variables en "Keys and secrets". Cada publicación gasta unos 15 créditos del plan gratis: juntar cambios
+   antes de subir a `main`.
 
 Siguiente:
-3. Netlify: importar este repositorio, poner las 2 variables y publicar.
 4. Supabase → Authentication → URL Configuration → Site URL = dirección de Netlify.
 5. Primer ingreso (cambiar contraseña), configuración inicial (sucursales, servicios y precios, precios del
    programa, cuentas bancarias, identidad) y crear usuarios.
