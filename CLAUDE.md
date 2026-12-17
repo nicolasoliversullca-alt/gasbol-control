@@ -34,6 +34,9 @@ Hecho:
    2 variables en "Keys and secrets". Cada publicación gasta unos 15 créditos del plan gratis: juntar cambios
    antes de subir a `main`.
 
+Arreglo 17-dic: el proyecto nuevo de Supabase venía sin permisos para la app (`app_puede_leer = false`);
+se agregó la sección 0 de `01_instalacion_fase1.sql` (grants + default privileges) y se rearmó el instalador.
+
 Siguiente:
 4. Supabase → Authentication → URL Configuration → Site URL = dirección de Netlify.
 5. Primer ingreso (cambiar contraseña), configuración inicial (sucursales, servicios y precios, precios del
